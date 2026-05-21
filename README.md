@@ -4,14 +4,14 @@
 
 ---
 
-## 🛠️ The Architecture Mindset
+## The Architecture Mindset
 I operate at the convergence of **VFX pipelines, generative AI orchestration, and high-performance cloud infrastructure**. Rather than treating AI as an isolated black-box API, I build the systems that compile, deploy, and scale models inside hybrid production environments—connecting the creative DCC desktop (Foundry Nuke, ComfyUI) with serverless cloud infrastructure (AWS, serverless GPU clusters).
 
 > **Core Philosophy:** Minimize creative latency through robust engineering. Elevate the artist pipeline from static files to dynamic semantic indexers and serverless rendering brokers.
 
 ---
 
-## ⚡ Flagship Architectures
+## Flagship Architectures
 
 ```mermaid
 graph TD
@@ -43,7 +43,7 @@ graph TD
 
 ---
 
-## 🪐 Flagships
+## Flagships
 
 ### 1. [ComfyBridge Cloud](https://github.com/Serces19/ComfyBridge_Cloud)
 *Foundry Nuke to ComfyUI Cloud Orchestrator • Python, PySide, AWS, Serverless*
@@ -71,7 +71,7 @@ graph TD
 
 ---
 
-## 🧬 Technical Specialties
+## Technical Specialties
 
 * **Pipeline Engineering:** Foundry Nuke scripting, ComfyUI customized node architectures, custom C++ plugin compilation, asset resolution pipelines (USD, EXR).
 * **AI & Compute Orchestration:** PyTorch, model quantization (GGUF, ExLlama), model fine-tuning (LoRA, PEFT), latent space interpolation, vector database tuning (FAISS, Chroma).
@@ -80,7 +80,7 @@ graph TD
 
 ---
 
-## 🔮 2026 Focus & Roadmap
+## 2026 Focus & Roadmap
 
 * [ ] **Dynamic Latent Streaming:** Building an optimized protocol to stream live diffusion steps directly into the Nuke viewer cache (reducing feedback loops to < 500ms).
 * [ ] **Distributed FAISS Pipelines:** Scaling semantic indices to multi-node hybrid networks capable of searching petabyte-scale studio vaults.
@@ -88,7 +88,7 @@ graph TD
 
 ---
 
-## 📡 Get In Touch
+## Get In Touch
 * **Email:** sergioces19@gmail.com
 * **GitHub:** [@Serces19](https://github.com/Serces19)
 * **Focus Areas:** Let's discuss cloud TD architectures, hybrid GPU scaling, and AI-native creative pipelines.
