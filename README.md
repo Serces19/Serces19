@@ -1,5 +1,5 @@
 # Sergio Céspedes
-### **Cloud Pipeline TD & AI Infrastructure Engineer**
+### **Computer Vision / MLops Engineer**
 *Optimizing distributed compute, serverless GPU pipelines, and intelligent automation systems for VFX & Creative Technology.*
 
 ---
