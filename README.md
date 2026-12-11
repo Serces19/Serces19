@@ -1,6 +1,6 @@
 # Sergio Céspedes
 ### **Computer Vision / MLops Engineer**
-*Optimizing distributed compute, serverless GPU pipelines, and intelligent automation systems for VFX & Creative Technology.*
+*Optimizing distributed compute, serverless GPU pipelines, and intelligent automation systems for Ml.*
 
 ---
 
